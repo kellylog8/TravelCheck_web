@@ -1,0 +1,54 @@
+{
+  "iso2": "IN",
+  "nameKo": "인도",
+  "nameEn": "India",
+  "nameCn": "印度",
+  "nameJp": "インド",
+  "power": {
+    "plug": [
+      "C",
+      "D",
+      "M"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "OZ",
+    "AI",
+    "SQ",
+    "TR"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/baggage/free-baggage"
+      },
+      {
+        "code": "AI",
+        "name": "AI",
+        "url": null
+      },
+      {
+        "code": "SQ",
+        "name": "Singapore Airlines",
+        "url": "https://www.singaporeair.com/en_UK/kr/travel-info/baggage/"
+      },
+      {
+        "code": "TR",
+        "name": "Scoot",
+        "url": "https://www.flyscoot.com/en/fly-scoot/before-you-fly/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.599+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

@@ -1,0 +1,40 @@
+{
+  "iso2": "SA",
+  "nameKo": "사우디아라비아",
+  "nameEn": "Saudi Arabia",
+  "nameCn": "沙特阿拉伯",
+  "nameJp": "サウジアラビア",
+  "power": {
+    "plug": [
+      "G"
+    ],
+    "voltage": "230V",
+    "frequency": "60Hz"
+  },
+  "airline": [
+    "EK",
+    "QR",
+    "KE"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "EK",
+        "name": "Emirates",
+        "url": "https://www.emirates.com/kr/english/before-you-fly/baggage/"
+      },
+      {
+        "code": "QR",
+        "name": "Qatar Airways",
+        "url": "https://www.qatarairways.com/en-kr/baggage.html"
+      },
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.602+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

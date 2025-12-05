@@ -1,0 +1,41 @@
+{
+  "iso2": "MP",
+  "nameKo": "사이판(미국령)",
+  "nameEn": "Northern Mariana Islands",
+  "nameCn": "北马里亚纳群岛",
+  "nameJp": "北マリアナ諸島",
+  "power": {
+    "plug": [
+      "A",
+      "B"
+    ],
+    "voltage": "110V",
+    "frequency": "60Hz"
+  },
+  "airline": [
+    "KE",
+    "7C",
+    "TW"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "7C",
+        "name": "Jeju Air",
+        "url": "https://www.jejuair.net/ko/additionalService/service/preorderedBaggage.do"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/serviceInfo/contents/1148"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.135+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

@@ -1,0 +1,35 @@
+{
+  "iso2": "CH",
+  "nameKo": "스위스",
+  "nameEn": "Switzerland",
+  "nameCn": "瑞士",
+  "nameJp": "スイス",
+  "power": {
+    "plug": [
+      "C",
+      "J"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "LX"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "LX",
+        "name": "SWISS",
+        "url": "https://www.swiss.com/kr/en/prepare/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.129+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

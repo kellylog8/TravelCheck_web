@@ -1,0 +1,41 @@
+{
+  "iso2": "IL",
+  "nameKo": "이스라엘",
+  "nameEn": "Israel",
+  "nameCn": "以色列",
+  "nameJp": "イスラエル",
+  "power": {
+    "plug": [
+      "C",
+      "H"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "TK",
+    "EK",
+    "QR"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "TK",
+        "name": "Turkish Airlines",
+        "url": "https://www.turkishairlines.com/en-int/any-questions/free-baggage/"
+      },
+      {
+        "code": "EK",
+        "name": "Emirates",
+        "url": "https://www.emirates.com/kr/english/before-you-fly/baggage/"
+      },
+      {
+        "code": "QR",
+        "name": "Qatar Airways",
+        "url": "https://www.qatarairways.com/en-kr/baggage.html"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.601+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

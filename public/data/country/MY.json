@@ -1,0 +1,58 @@
+{
+  "iso2": "MY",
+  "nameKo": "말레이시아",
+  "nameEn": "Malaysia",
+  "nameCn": "马来西亚",
+  "nameJp": "マレーシア",
+  "power": {
+    "plug": [
+      "G"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "OZ",
+    "MH",
+    "AK",
+    "TW",
+    "7C"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/contents/user-guide"
+      },
+      {
+        "code": "MH",
+        "name": "Malaysia Airlines",
+        "url": "https://www.malaysiaairlines.com/kr/en/plan/baggage.html"
+      },
+      {
+        "code": "AK",
+        "name": "AirAsia",
+        "url": "https://support.airasia.com/s/article/Baggage-Information"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/serviceInfo/contents/1148"
+      },
+      {
+        "code": "7C",
+        "name": "Jeju Air",
+        "url": "https://www.jejuair.net/ko/additionalService/service/preorderedBaggage.do"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.121+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

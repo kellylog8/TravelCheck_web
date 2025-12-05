@@ -1,0 +1,41 @@
+{
+  "iso2": "KH",
+  "nameKo": "캄보디아",
+  "nameEn": "Cambodia",
+  "nameCn": "柬埔寨",
+  "nameJp": "カンボジア",
+  "power": {
+    "plug": [
+      "A",
+      "C"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "OZ",
+    "TW"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/baggage/free-baggage"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.599+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

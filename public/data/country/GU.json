@@ -1,0 +1,47 @@
+{
+  "iso2": "GU",
+  "nameKo": "괌(미국령)",
+  "nameEn": "Guam",
+  "nameCn": "关岛",
+  "nameJp": "グアム",
+  "power": {
+    "plug": [
+      "A",
+      "B"
+    ],
+    "voltage": "110V",
+    "frequency": "60Hz"
+  },
+  "airline": [
+    "KE",
+    "7C",
+    "TW",
+    "LJ"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "7C",
+        "name": "Jeju Air",
+        "url": "https://www.jejuair.net/ko/additionalService/service/preorderedBaggage.do"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/serviceInfo/contents/1148"
+      },
+      {
+        "code": "LJ",
+        "name": "Jin Air",
+        "url": "https://www.jinair.com/ready/carryBaggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.135+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

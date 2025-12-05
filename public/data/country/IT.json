@@ -1,0 +1,42 @@
+{
+  "iso2": "IT",
+  "nameKo": "이탈리아",
+  "nameEn": "Italy",
+  "nameCn": "意大利",
+  "nameJp": "イタリア",
+  "power": {
+    "plug": [
+      "C",
+      "F",
+      "L"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "AZ",
+    "TK"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "AZ",
+        "name": "ITA Airways",
+        "url": "https://www.ita-airways.com/en_en/fly-ita/baggage.html"
+      },
+      {
+        "code": "TK",
+        "name": "Turkish Airlines",
+        "url": "https://www.turkishairlines.com/en-int/any-questions/free-baggage/"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.128+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

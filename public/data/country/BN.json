@@ -1,0 +1,34 @@
+{
+  "iso2": "BN",
+  "nameKo": "브루나이",
+  "nameEn": "Brunei",
+  "nameCn": "文莱",
+  "nameJp": "ブルネイ",
+  "power": {
+    "plug": [
+      "G"
+    ],
+    "voltage": "240V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "BI",
+    "SQ"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "BI",
+        "name": "Royal Brunei",
+        "url": "https://www.flyroyalbrunei.com/global/en/information/baggage/"
+      },
+      {
+        "code": "SQ",
+        "name": "Singapore Airlines",
+        "url": "https://www.singaporeair.com/en_UK/kr/travel-info/baggage/"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.598+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

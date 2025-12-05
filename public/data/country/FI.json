@@ -1,0 +1,35 @@
+{
+  "iso2": "FI",
+  "nameKo": "핀란드",
+  "nameEn": "Finland",
+  "nameCn": "芬兰",
+  "nameJp": "フィンランド",
+  "power": {
+    "plug": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "AY"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "AY",
+        "name": "Finnair",
+        "url": "https://www.finnair.com/kr-en/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.133+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

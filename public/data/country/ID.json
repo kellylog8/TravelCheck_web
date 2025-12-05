@@ -1,0 +1,41 @@
+{
+  "iso2": "ID",
+  "nameKo": "인도네시아",
+  "nameEn": "Indonesia",
+  "nameCn": "印度尼西亚",
+  "nameJp": "インドネシア",
+  "power": {
+    "plug": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "GA",
+    "TW"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "GA",
+        "name": "Garuda Indonesia",
+        "url": "https://www.garuda-indonesia.com/other/baggage"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/serviceInfo/contents/1148"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.123+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

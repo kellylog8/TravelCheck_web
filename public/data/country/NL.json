@@ -1,0 +1,35 @@
+{
+  "iso2": "NL",
+  "nameKo": "네덜란드",
+  "nameEn": "Netherlands",
+  "nameCn": "荷兰",
+  "nameJp": "オランダ",
+  "power": {
+    "plug": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "KE",
+    "KL"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "KL",
+        "name": "KLM",
+        "url": "https://www.klm.co.kr/information/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.128+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

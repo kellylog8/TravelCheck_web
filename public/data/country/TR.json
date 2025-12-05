@@ -1,0 +1,35 @@
+{
+  "iso2": "TR",
+  "nameKo": "튀르키예",
+  "nameEn": "Türkiye",
+  "nameCn": "土耳其",
+  "nameJp": "トルコ",
+  "power": {
+    "plug": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "TK",
+    "KE"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "TK",
+        "name": "Turkish Airlines",
+        "url": "https://www.turkishairlines.com/en-int/any-questions/free-baggage/"
+      },
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.601+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

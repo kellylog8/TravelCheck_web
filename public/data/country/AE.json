@@ -1,0 +1,46 @@
+{
+  "iso2": "AE",
+  "nameKo": "아랍에미리트",
+  "nameEn": "United Arab Emirates",
+  "nameCn": "阿联酋",
+  "nameJp": "アラブ首長国連邦",
+  "power": {
+    "plug": [
+      "G"
+    ],
+    "voltage": "230V",
+    "frequency": "50Hz"
+  },
+  "airline": [
+    "EK",
+    "EY",
+    "KE",
+    "OZ"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "EK",
+        "name": "Emirates",
+        "url": "https://www.emirates.com/kr/english/before-you-fly/baggage/"
+      },
+      {
+        "code": "EY",
+        "name": "Etihad",
+        "url": "https://www.etihad.com/en-kr/before-you-fly/baggage"
+      },
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/baggage/free-baggage"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:14:58.600+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

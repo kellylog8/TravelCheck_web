@@ -1,0 +1,66 @@
+{
+  "iso2": "PH",
+  "nameKo": "필리핀",
+  "nameEn": "Philippines",
+  "nameCn": "菲律宾",
+  "nameJp": "フィリピン",
+  "power": {
+    "plug": [
+      "A",
+      "B",
+      "C"
+    ],
+    "voltage": "220V",
+    "frequency": "60Hz"
+  },
+  "airline": [
+    "KE",
+    "OZ",
+    "PR",
+    "5J",
+    "7C",
+    "LJ",
+    "TW"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/contents/user-guide"
+      },
+      {
+        "code": "PR",
+        "name": "Philippine Airlines",
+        "url": "https://www.philippineairlines.com/TravelInformation/BaggageInformation"
+      },
+      {
+        "code": "5J",
+        "name": "Cebu Pacific",
+        "url": "https://www.cebupacificair.com/en-PH/Pages/fees-and-charges/baggage"
+      },
+      {
+        "code": "7C",
+        "name": "Jeju Air",
+        "url": "https://www.jejuair.net/ko/additionalService/service/preorderedBaggage.do"
+      },
+      {
+        "code": "LJ",
+        "name": "Jin Air",
+        "url": "https://www.jinair.com/ready/carryBaggage"
+      },
+      {
+        "code": "TW",
+        "name": "T'way Air",
+        "url": "https://www.twayair.com/app/serviceInfo/contents/1148"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.123+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}

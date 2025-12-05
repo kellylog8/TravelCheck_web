@@ -1,0 +1,47 @@
+{
+  "iso2": "CA",
+  "nameKo": "캐나다",
+  "nameEn": "Canada",
+  "nameCn": "加拿大",
+  "nameJp": "カナダ",
+  "power": {
+    "plug": [
+      "A",
+      "B"
+    ],
+    "voltage": "120V",
+    "frequency": "60Hz"
+  },
+  "airline": [
+    "KE",
+    "OZ",
+    "YP",
+    "AC"
+  ],
+  "baggage": {
+    "links": [
+      {
+        "code": "KE",
+        "name": "Korean Air",
+        "url": "https://www.koreanair.com/kr/ko/airport/baggage"
+      },
+      {
+        "code": "OZ",
+        "name": "Asiana Airlines",
+        "url": "https://flyasiana.com/C/KR/KO/contents/user-guide"
+      },
+      {
+        "code": "YP",
+        "name": "Air Premia",
+        "url": "https://www.airpremia.com/kr/ko/support/baggage/free-baggage"
+      },
+      {
+        "code": "AC",
+        "name": "Air Canada",
+        "url": "https://www.aircanada.com/kr/en/aco/home/plan/baggage.html"
+      }
+    ]
+  },
+  "updatedAt": "2025-08-21T15:47:19.136+09:00",
+  "_note": "항공사/수하물 링크는 수시 변경 가능 — 운영 중 확인/보정 필요"
+}
